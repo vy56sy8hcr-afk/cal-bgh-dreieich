@@ -220,6 +220,8 @@ def generate_ics(events):
             falten(f"LOCATION:{ics_escape(event['location'])}"),
             falten(f"DESCRIPTION:{ics_escape(baue_notiz(event))}"),
             falten(f"URL:{event['url']}"),
+            "TRANSP:TRANSPARENT",
+            "X-MICROSOFT-CDO-BUSYSTATUS:FREE",
             "END:VEVENT",
         ])
 
